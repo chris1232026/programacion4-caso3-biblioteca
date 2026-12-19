@@ -1,0 +1,14 @@
+C:\Users\SCPC518\Desktop\evaluacion 2\Caso3\bin\Debug\net9.0\Caso3.exe
+C:\Users\SCPC518\Desktop\evaluacion 2\Caso3\bin\Debug\net9.0\Caso3.deps.json
+C:\Users\SCPC518\Desktop\evaluacion 2\Caso3\bin\Debug\net9.0\Caso3.runtimeconfig.json
+C:\Users\SCPC518\Desktop\evaluacion 2\Caso3\bin\Debug\net9.0\Caso3.dll
+C:\Users\SCPC518\Desktop\evaluacion 2\Caso3\bin\Debug\net9.0\Caso3.pdb
+C:\Users\SCPC518\Desktop\evaluacion 2\Caso3\obj\Debug\net9.0\Caso3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SCPC518\Desktop\evaluacion 2\Caso3\obj\Debug\net9.0\Caso3.AssemblyInfoInputs.cache
+C:\Users\SCPC518\Desktop\evaluacion 2\Caso3\obj\Debug\net9.0\Caso3.AssemblyInfo.cs
+C:\Users\SCPC518\Desktop\evaluacion 2\Caso3\obj\Debug\net9.0\Caso3.csproj.CoreCompileInputs.cache
+C:\Users\SCPC518\Desktop\evaluacion 2\Caso3\obj\Debug\net9.0\Caso3.dll
+C:\Users\SCPC518\Desktop\evaluacion 2\Caso3\obj\Debug\net9.0\refint\Caso3.dll
+C:\Users\SCPC518\Desktop\evaluacion 2\Caso3\obj\Debug\net9.0\Caso3.pdb
+C:\Users\SCPC518\Desktop\evaluacion 2\Caso3\obj\Debug\net9.0\Caso3.genruntimeconfig.cache
+C:\Users\SCPC518\Desktop\evaluacion 2\Caso3\obj\Debug\net9.0\ref\Caso3.dll
